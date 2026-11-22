@@ -74,7 +74,7 @@ udp        0      0 127.0.0.1:53            0.0.0.0:*                           
 
 ### _Analyse wireshark_
 Voici une trace wireshark où l'ont peut voir que la réponse DNS est refusé.
-![Capture wireshark](capture_wireshark_dns.png)
+![Capture wireshark](Capture_wireshark_dns.png)
 
 ## 3. Identification et description du problème
 Pour résumer : 
