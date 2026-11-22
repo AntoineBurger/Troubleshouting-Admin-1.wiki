@@ -2,7 +2,7 @@
 
 - Auteur(s) : URGER Antoine
 - Date : 09/11/2026
-- Usage des IAGs : None
+- Usage des IAG : None
 
 ## 1. Bug Report
 
