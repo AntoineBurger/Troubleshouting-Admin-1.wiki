@@ -1,4 +1,4 @@
-# Rapport troubleshouting DNS WoodyToys (EX-1)
+# Rapport troubleshooting DNS WoodyToys (EX-1)
 
 - Auteur(s) : URGER Antoine
 - Date : 22/11/2026
