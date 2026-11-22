@@ -1,4 +1,4 @@
-# Rapport troubleshouting WoodyToys (EX-1)
+# Rapport troubleshooting WoodyToys (EX-1)
 
 - Auteur(s) : URGER Antoine
 - Date : 09/11/2026
