@@ -84,7 +84,7 @@ Conclusion l'ip dns n'est pas correctement configurée.
 
 Je vais effectuer une capture pendant les échanges entre un ordinateur qui démarre et le serveur DHCP.
 
-![Capture wireshark](Capture_wireshark.png)
+![Capture wireshark](Capture_wireshark_dhcp.png)
 
 ## 3. Identification et description du problème
 
