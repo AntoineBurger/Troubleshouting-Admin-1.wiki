@@ -121,19 +121,20 @@ On peut y voir que le résolveur n'accepte pas notre sous-réseau ```192.168.0.0
 ## 4. Proposition de solution
 Le problème peut être résolu en changeant : 
 
-´´´ 
+```BASH
 allow-recursion {
-                        192.168.1.0/24;
-                        127.0.0.1/32;
-        }; 
-´´´
+                 192.168.1.0/24;
+                 127.0.0.1/32;
+                 }; 
+```
 par : 
-´´´ 
+
+```BASH
 allow-recursion {
-                        192.168.0.0/24;
-                        127.0.0.1/32;
-        }; 
-´´´
+                 192.168.0.0/24;
+                 127.0.0.1/32;
+                 }; 
+```
 
 On peut vérifier la réussite par la commande ``` ping google.com ```
 Résultat : 
