@@ -1,7 +1,7 @@
 # Rapport troubleshooting DNS WoodyToys (EX-1)
 
 - Auteur(s) : URGER Antoine
-- Date : 22/11/2026
+- Date : 17/12/2026
 - Usage des IAGs : Vérification de l'orthographe
 
 ## 1. Bug Report
